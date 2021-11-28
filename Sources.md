@@ -5,6 +5,6 @@
 
 2.for adding c++ to vscode i used code runner in the vscode plugins tab.
 
-3.for running code on windows i used [mingw](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe/download) (warning: this will start downloading with in 5 seconds of being whithin the website).
+3.for running code on windows i used [mingw](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe/download) (warning: this will start downloading with in 5 seconds of being in the website).
 
 this is all the sources i used for now.
