@@ -1,4 +1,4 @@
-### C++ learnign
+### C++ learning
 in here i will be uploading all the code and my journy for learning c++,
 i will be explaing in the code what each single thing does in the code, if we already covered it i will not explain the same thing twice.
 
