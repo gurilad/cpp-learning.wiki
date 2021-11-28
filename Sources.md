@@ -1,6 +1,6 @@
-###This page will contain all the sources i used for the project:
+### This page will contain all the sources i used for the project:
 
-#i am using the following things:
+# i am using the following things:
 1.i am using a [Tutorial](https://www.youtube.com/watch?v=lPd13fsU-CQ&list=PLzMcBGfZo4-lmGC8VW0iu6qfMHjy7gLQ3) by [Tech With Tim](https://www.youtube.com/channel/UC4JX40jDee_tINbkjycV4Sg).
 
 2.for adding c++ to vscode i used code runner in the vscode plugins tab.
