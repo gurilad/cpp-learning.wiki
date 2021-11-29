@@ -8,4 +8,5 @@
 3.for running code on windows i used [mingw](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe/download) (warning: this will start downloading with in 5 seconds of being in the website).
 
 4.for more advanced c++ stuff i used the [tutorials](https://www.youtube.com/watch?v=18c3MTX0PK0&list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb) by [the chreno](https://www.youtube.com/channel/UCQ-W1KE9EYfdxhL6S4twUNw)
+
 this is all the sources i used for now.
