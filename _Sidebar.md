@@ -1,1 +1,1 @@
-![c++](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FC%252B%252B&psig=AOvVaw1AoXaj0uwm9ULEH4yqx9h0&ust=1638486081328000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCOCz37jaw_QCFQAAAAAdAAAAABAD)
+![c++](https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg)
