@@ -7,6 +7,8 @@
 
 3.for running code on windows i used [mingw](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe/download) (warning: this will start downloading with in 5 seconds of being in the website).
 
+### for the next part i am going to learn how to work with arduinos so these sources will be for arduino tutorials:
+1.for the programing side of things for the most part i will be using my past experience and a [tutorial](https://www.youtube.com/watch?v=QO_Jlz1qpDw) by [Derek Banas](youtube.com/channel/UCwRXb5dUK4cvsHbx-rGzSgw)
 
 
 this is all the sources i used for now.
